@@ -1,13 +1,13 @@
 <h1 align="center">Hi 👋, I'm Abhishek Sharma</h1>
-<h3 align="center">A passionate Cloud-Computing and Cyber-Security Student from India</h3>
+<h3 align="center">Passionate about AIML, Cloud-Computing and AI-Infra</h3>
 
 <img align="right" alt="coding" width="400" src="https://media.tenor.com/jCk8c5_Q4J0AAAAC/hacker.gif">
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=abhisheksharma6903&label=Profile%20views&color=0e75b6&style=flat" alt="abhisheksharma6903" /> </p>
 
-- 🌱 I’m currently learning **Ehtical_Hacking and Competitive Programming**
+- 🌱 I'm into **AIML, Cloud and infrastructure **
 
-- 💬 Ask me about **Cloud Computing : AWS**
+- 💬 Ask me about **AIML: Cloud Computing : AI-infrastructure :  AWS**
 
 - 📫 How to reach me **abhiabhishek6903@gmail.com**
 
